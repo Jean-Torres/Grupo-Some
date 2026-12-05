@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="p-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f8f4"/>
+      <stop offset="1" stop-color="#e1f1e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p-sky)"/>
+  <path d="M0 330 C 160 270 340 330 520 290 C 640 264 720 290 800 270 L800 600 L0 600 Z" fill="#8bcfab"/>
+  <path d="M0 400 C 220 350 460 410 800 360 L800 600 L0 600 Z" fill="#4fae80"/>
+
+  <!-- Galpón -->
+  <g>
+    <rect x="130" y="300" width="400" height="120" fill="#ffffff"/>
+    <path d="M110 304 L330 232 L550 304 Z" fill="#14513a"/>
+    <rect x="130" y="300" width="400" height="10" fill="#0f3a2b"/>
+    <g fill="#8bcfab">
+      <rect x="160" y="340" width="70" height="46" rx="3"/><rect x="250" y="340" width="70" height="46" rx="3"/>
+      <rect x="340" y="340" width="70" height="46" rx="3"/><rect x="430" y="340" width="70" height="46" rx="3"/>
+    </g>
+  </g>
+
+  <path d="M0 600 L0 430 C 240 410 520 420 800 405 L800 600 Z" fill="#2a8a5f"/>
+
+  <!-- Gallinas -->
+  <g id="hen">
+    <ellipse cx="560" cy="500" rx="58" ry="42" fill="#ffffff"/>
+    <path d="M510 492 Q 490 470 512 462 Q 520 484 540 486 Z" fill="#f2f2ec"/>
+    <circle cx="610" cy="458" r="22" fill="#ffffff"/>
+    <path d="M598 440 Q 604 424 612 438 Q 620 424 626 442 Z" fill="#c8342f"/>
+    <path d="M630 458 L652 466 L630 472 Z" fill="#e8a53a"/>
+    <circle cx="614" cy="456" r="3.5" fill="#0c1713"/>
+    <path d="M612 476 Q 620 494 612 500 Z" fill="#c8342f"/>
+    <g stroke="#e8a53a" stroke-width="5" stroke-linecap="round"><path d="M548 540 L548 566"/><path d="M572 540 L572 566"/></g>
+  </g>
+  <g transform="translate(-300 50) scale(0.8)">
+    <ellipse cx="560" cy="500" rx="58" ry="42" fill="#ffffff"/>
+    <path d="M510 492 Q 490 470 512 462 Q 520 484 540 486 Z" fill="#f2f2ec"/>
+    <circle cx="610" cy="458" r="22" fill="#ffffff"/>
+    <path d="M598 440 Q 604 424 612 438 Q 620 424 626 442 Z" fill="#c8342f"/>
+    <path d="M630 458 L652 466 L630 472 Z" fill="#e8a53a"/>
+    <circle cx="614" cy="456" r="3.5" fill="#0c1713"/>
+    <g stroke="#e8a53a" stroke-width="5" stroke-linecap="round"><path d="M548 540 L548 566"/><path d="M572 540 L572 566"/></g>
+  </g>
+</svg>

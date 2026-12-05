@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="a-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e1f1e8"/>
+      <stop offset="1" stop-color="#f6f8e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#a-sky)"/>
+  <circle cx="610" cy="150" r="54" fill="#f6dd8e"/>
+  <path d="M0 330 L120 270 L240 320 L380 250 L520 322 L660 262 L800 326 L800 600 L0 600 Z" fill="#8bcfab"/>
+  <path d="M0 360 C 200 320 420 350 800 330 L800 600 L0 600 Z" fill="#4fae80"/>
+
+  <!-- Silos y bodega -->
+  <g>
+    <rect x="520" y="258" width="46" height="112" fill="#14513a"/>
+    <path d="M520 258 Q543 228 566 258 Z" fill="#0f3a2b"/>
+    <rect x="574" y="282" width="46" height="88" fill="#1b6b4b"/>
+    <path d="M574 282 Q597 252 620 282 Z" fill="#14513a"/>
+    <rect x="440" y="318" width="74" height="52" fill="#0f3a2b"/>
+    <path d="M432 318 L477 292 L522 318 Z" fill="#c8342f"/>
+  </g>
+
+  <!-- Surcos en perspectiva -->
+  <path d="M0 600 L0 380 C 250 360 520 372 800 360 L800 600 Z" fill="#2a8a5f"/>
+  <g stroke="#14513a" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M60 600 L300 378"/><path d="M170 600 L360 378"/><path d="M290 600 L420 378"/>
+    <path d="M420 600 L480 378"/><path d="M550 600 L540 378"/><path d="M680 600 L600 378"/>
+    <path d="M800 600 L660 378"/>
+  </g>
+  <g stroke="#8bcfab" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M110 600 L330 378"/><path d="M230 600 L390 378"/><path d="M355 600 L450 378"/>
+    <path d="M485 600 L510 378"/><path d="M615 600 L570 378"/><path d="M740 600 L630 378"/>
+  </g>
+</svg>

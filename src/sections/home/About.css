@@ -1,0 +1,31 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+}
+
+.about__body {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+  max-width: 58ch;
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+}
+
+.about__visual {
+  width: 100%;
+  max-width: 520px;
+  justify-self: center;
+}
+
+@media (max-width: 899px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__visual {
+    max-width: 460px;
+  }
+}

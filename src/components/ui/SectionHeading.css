@@ -1,0 +1,58 @@
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.1rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--green-600);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--red-500);
+}
+
+.heading__title {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  color: var(--green-900);
+  text-wrap: balance;
+}
+
+.heading__lead {
+  margin-top: 1.1rem;
+  max-width: 62ch;
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+}
+
+.heading--center {
+  text-align: center;
+  margin-inline: auto;
+  max-width: 760px;
+}
+
+.heading--center .eyebrow {
+  justify-content: center;
+}
+
+.heading--center .heading__lead {
+  margin-inline: auto;
+}
+
+.heading--dark .eyebrow {
+  color: var(--green-300);
+}
+
+.heading--dark .heading__title {
+  color: var(--white);
+}
+
+.heading--dark .heading__lead {
+  color: rgb(255 255 255 / 76%);
+}

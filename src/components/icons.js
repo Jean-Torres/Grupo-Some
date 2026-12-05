@@ -1,0 +1,20 @@
+// Único punto de entrada de iconos (Lucide). Si se cambia de librería,
+// solo hay que tocar este archivo.
+export {
+  ArrowRight,
+  ArrowUpRight,
+  Building2,
+  Cpu,
+  Egg,
+  Handshake,
+  HeartHandshake,
+  Mail,
+  MapPin,
+  MapPinned,
+  Menu,
+  Phone,
+  Sprout,
+  Users,
+  Wheat,
+  X,
+} from 'lucide-react';

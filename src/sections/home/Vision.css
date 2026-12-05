@@ -1,0 +1,58 @@
+.vision {
+  position: relative;
+  overflow: hidden;
+}
+
+.vision__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+}
+
+.vision__eyebrow {
+  color: var(--green-300);
+}
+
+.vision__quote {
+  position: relative;
+  padding-left: clamp(1.25rem, 3vw, 2rem);
+  border-left: 3px solid var(--red-500);
+}
+
+.vision__quote p {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.6vw, 2.9rem);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.vision__media {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 30px 60px -30px rgb(0 0 0 / 70%);
+  border: 1px solid rgb(255 255 255 / 10%);
+}
+
+.vision__media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 10;
+  object-fit: cover;
+}
+
+@media (max-width: 899px) {
+  .vision__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vision__media {
+    max-width: 520px;
+  }
+
+  .vision__media img {
+    aspect-ratio: 4 / 3;
+  }
+}

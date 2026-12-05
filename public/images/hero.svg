@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071d15"/>
+      <stop offset="0.55" stop-color="#0f3a2b"/>
+      <stop offset="1" stop-color="#2a8a5f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e9f6c9" stop-opacity="0.85"/>
+      <stop offset="0.35" stop-color="#8bcfab" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8bcfab" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- Red de nodos: tecnología -->
+  <g stroke="#8bcfab" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <polyline points="980,110 1120,170 1250,120 1390,200 1500,140"/>
+    <polyline points="1120,170 1180,260 1320,290 1390,200"/>
+    <polyline points="1250,120 1320,290"/>
+  </g>
+  <g fill="#8bcfab" fill-opacity="0.7">
+    <circle cx="980" cy="110" r="4"/><circle cx="1120" cy="170" r="5"/><circle cx="1250" cy="120" r="4"/>
+    <circle cx="1390" cy="200" r="5"/><circle cx="1500" cy="140" r="4"/><circle cx="1180" cy="260" r="4"/>
+    <circle cx="1320" cy="290" r="5"/>
+  </g>
+  <circle cx="1250" cy="120" r="7" fill="#c8342f"/>
+  <circle cx="1250" cy="120" r="16" fill="none" stroke="#c8342f" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Resplandor del amanecer -->
+  <circle cx="1060" cy="560" r="330" fill="url(#glow)"/>
+  <circle cx="1060" cy="575" r="62" fill="#f1f8d6" fill-opacity="0.92"/>
+
+  <!-- Arco de acento rojo -->
+  <path d="M 640 640 Q 1060 150 1480 640" fill="none" stroke="#c8342f" stroke-opacity="0.38" stroke-width="2"/>
+
+  <!-- Montañas lejanas -->
+  <path d="M0 560 L140 470 L260 540 L400 430 L560 560 L700 500 L860 600 L1010 520 L1160 610 L1320 500 L1460 580 L1600 520 L1600 900 L0 900 Z" fill="#14513a" fill-opacity="0.85"/>
+
+  <!-- Colinas medias con cultivos -->
+  <path d="M0 640 C 220 560 420 620 640 600 C 860 580 1040 640 1260 610 C 1400 590 1500 600 1600 580 L1600 900 L0 900 Z" fill="#0f3a2b"/>
+  <g stroke="#4fae80" stroke-opacity="0.28" stroke-width="2" fill="none">
+    <path d="M900 700 C 1100 650 1300 660 1600 640"/>
+    <path d="M880 730 C 1100 685 1320 695 1600 676"/>
+    <path d="M860 762 C 1100 722 1340 732 1600 714"/>
+    <path d="M840 796 C 1100 760 1360 770 1600 754"/>
+  </g>
+
+  <!-- Industria: nave con dientes de sierra y chimenea -->
+  <g fill="#071d15">
+    <rect x="1190" y="548" width="150" height="62"/>
+    <path d="M1190 548 L1215 520 L1215 548 L1240 520 L1240 548 L1265 520 L1265 548 L1290 520 L1290 548 L1315 520 L1315 548 L1340 548 Z"/>
+    <rect x="1344" y="490" width="16" height="120"/>
+  </g>
+  <rect x="1340" y="484" width="24" height="8" fill="#0b2a1f"/>
+  <g fill="#f1f8d6" fill-opacity="0.8">
+    <rect x="1205" y="570" width="12" height="10"/><rect x="1230" y="570" width="12" height="10"/>
+    <rect x="1255" y="570" width="12" height="10"/>
+  </g>
+
+  <!-- Colinas cercanas -->
+  <path d="M0 740 C 260 670 520 730 760 710 C 1020 690 1260 760 1600 700 L1600 900 L0 900 Z" fill="#0b2a1f"/>
+
+  <!-- Comunidad: casas -->
+  <g fill="#071d15">
+    <path d="M180 760 L215 728 L250 760 L250 800 L180 800 Z"/>
+    <path d="M270 770 L300 742 L330 770 L330 805 L270 805 Z"/>
+    <path d="M360 758 L398 724 L436 758 L436 802 L360 802 Z"/>
+    <path d="M460 772 L488 746 L516 772 L516 806 L460 806 Z"/>
+  </g>
+  <g fill="#f1f8d6" fill-opacity="0.9">
+    <rect x="208" y="768" width="9" height="12"/><rect x="290" y="778" width="8" height="11"/>
+    <rect x="386" y="768" width="9" height="12"/><rect x="480" y="780" width="8" height="11"/>
+  </g>
+
+  <!-- Árboles -->
+  <g fill="#071d15">
+    <path d="M110 800 L130 740 L150 800 Z"/><path d="M96 800 L125 720 L154 800 Z" opacity="0.9"/>
+    <path d="M560 806 L578 756 L596 806 Z"/><path d="M1450 760 L1472 700 L1494 760 Z"/>
+  </g>
+
+  <rect y="800" width="1600" height="100" fill="#071d15"/>
+</svg>

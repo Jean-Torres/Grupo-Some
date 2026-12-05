@@ -1,0 +1,18 @@
+.coming {
+  display: grid;
+  align-items: center;
+  min-height: 60vh;
+  background: var(--paper);
+}
+
+.coming__title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--green-900);
+}
+
+.coming__text {
+  max-width: 48ch;
+  margin: 1rem 0 2rem;
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+}

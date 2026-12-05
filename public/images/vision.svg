@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="v-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f3a2b"/>
+      <stop offset="0.6" stop-color="#2a8a5f"/>
+      <stop offset="1" stop-color="#8bcfab"/>
+    </linearGradient>
+    <radialGradient id="v-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f1f8d6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f1f8d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1000" fill="url(#v-sky)"/>
+  <circle cx="450" cy="520" r="300" fill="url(#v-glow)"/>
+  <circle cx="450" cy="540" r="70" fill="#f9fce8"/>
+
+  <!-- Colinas -->
+  <path d="M0 560 C 160 500 300 540 450 520 C 620 496 760 540 900 500 L900 1000 L0 1000 Z" fill="#14513a"/>
+  <path d="M0 640 C 200 590 360 640 520 618 C 680 596 790 640 900 610 L900 1000 L0 1000 Z" fill="#0f3a2b"/>
+
+  <!-- Camino hacia el amanecer -->
+  <path d="M380 1000 C 420 860 440 760 446 640 L454 640 C 460 760 520 860 640 1000 Z" fill="#8bcfab" fill-opacity="0.75"/>
+
+  <!-- Viviendas -->
+  <g fill="#071d15">
+    <path d="M110 700 L150 662 L190 700 L190 750 L110 750 Z"/>
+    <path d="M210 716 L246 682 L282 716 L282 760 L210 760 Z"/>
+    <path d="M690 690 L732 650 L774 690 L774 744 L690 744 Z"/>
+    <path d="M790 712 L824 680 L858 712 L858 756 L790 756 Z"/>
+  </g>
+  <g fill="#f1f8d6" fill-opacity="0.9">
+    <rect x="140" y="708" width="12" height="16"/><rect x="236" y="724" width="11" height="14"/>
+    <rect x="720" y="702" width="12" height="16"/><rect x="816" y="722" width="10" height="14"/>
+  </g>
+
+  <!-- Brote: crecimiento -->
+  <g transform="translate(450 900)">
+    <path d="M0 0 C 0 -50 0 -90 0 -130" fill="none" stroke="#f9fce8" stroke-width="8" stroke-linecap="round"/>
+    <path d="M0 -92 C -60 -100 -84 -138 -80 -176 C -34 -170 -4 -140 0 -92 Z" fill="#8bcfab"/>
+    <path d="M0 -122 C 58 -128 86 -168 82 -208 C 34 -200 2 -166 0 -122 Z" fill="#ffffff"/>
+    <circle cx="86" cy="-214" r="7" fill="#c8342f"/>
+  </g>
+</svg>

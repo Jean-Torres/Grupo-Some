@@ -1,0 +1,44 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-shrink: 0;
+}
+
+.logo__mark {
+  flex-shrink: 0;
+}
+
+.logo__tile {
+  fill: var(--green-900);
+}
+
+.logo__lines {
+  stroke: var(--green-400);
+}
+
+.logo__name {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: var(--green-900);
+}
+
+.logo__name strong {
+  font-weight: 600;
+  color: var(--green-600);
+}
+
+/* Variante sobre fondo oscuro */
+.logo--dark .logo__tile {
+  fill: var(--green-700);
+}
+
+.logo--dark .logo__name {
+  color: var(--white);
+}
+
+.logo--dark .logo__name strong {
+  color: var(--green-300);
+}

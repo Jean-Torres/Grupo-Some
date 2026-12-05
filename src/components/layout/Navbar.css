@@ -1,0 +1,155 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgb(255 255 255 / 88%);
+  backdrop-filter: saturate(1.4) blur(14px);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid transparent;
+  transition:
+    box-shadow var(--t-med) var(--ease),
+    border-color var(--t-med) var(--ease);
+}
+
+.navbar.is-scrolled,
+.navbar.is-open {
+  border-bottom-color: var(--line);
+  box-shadow: 0 8px 24px -16px rgb(12 23 19 / 30%);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--nav-h);
+}
+
+.navbar__list {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.navbar__link {
+  position: relative;
+  display: block;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  transition: color var(--t-fast) var(--ease);
+}
+
+/* Subrayado que crece desde el centro */
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 0.2rem;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--green-500);
+  transform: scaleX(0);
+  transition: transform var(--t-med) var(--ease);
+}
+
+.navbar__link:hover {
+  color: var(--green-700);
+}
+
+.navbar__link:hover::after,
+.navbar__link.is-active::after {
+  transform: scaleX(1);
+}
+
+.navbar__link.is-active {
+  color: var(--green-700);
+}
+
+/* Punto rojo discreto en el elemento activo */
+.navbar__link.is-active::before {
+  content: '';
+  position: absolute;
+  top: 0.45rem;
+  right: 0.4rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--red-500);
+}
+
+.navbar__toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  color: var(--green-900);
+  transition: background-color var(--t-fast) var(--ease);
+}
+
+.navbar__toggle:hover {
+  background: var(--green-50);
+}
+
+/* ---------- Móvil y tablet pequeña ---------- */
+@media (max-width: 899px) {
+  .navbar__toggle {
+    display: inline-flex;
+  }
+
+  .navbar__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 24px 40px -24px rgb(12 23 19 / 35%);
+    padding: 0.5rem var(--gutter) 1.25rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+      opacity var(--t-med) var(--ease),
+      transform var(--t-med) var(--ease),
+      visibility 0s linear var(--t-med);
+  }
+
+  .navbar.is-open .navbar__nav {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition-delay: 0s;
+  }
+
+  .navbar__list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .navbar__link {
+    padding: 1rem 0.25rem;
+    font-size: 1.05rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .navbar__list li:last-child .navbar__link {
+    border-bottom: 0;
+  }
+
+  .navbar__link::after {
+    display: none;
+  }
+
+  .navbar__link.is-active::before {
+    top: 50%;
+    right: 0.25rem;
+    transform: translateY(-50%);
+  }
+}

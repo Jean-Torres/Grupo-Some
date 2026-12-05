@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="t-glow" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#2a8a5f" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2a8a5f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0b2a1f"/>
+  <rect width="800" height="600" fill="url(#t-glow)"/>
+
+  <!-- Circuitos -->
+  <g stroke="#4fae80" stroke-opacity="0.55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 250 L300 160 L140 160 L140 90"/>
+    <path d="M360 250 L360 120 L520 120 L520 60"/>
+    <path d="M440 250 L440 170 L620 170 L620 110 L720 110"/>
+    <path d="M500 300 L650 300 L650 380 L730 380"/>
+    <path d="M300 350 L300 440 L170 440 L170 520"/>
+    <path d="M360 350 L360 490 L520 490 L520 550"/>
+    <path d="M440 350 L440 430 L610 430 L610 500"/>
+    <path d="M300 300 L150 300 L150 240 L80 240"/>
+  </g>
+  <g fill="#8bcfab">
+    <circle cx="140" cy="90" r="8"/><circle cx="520" cy="60" r="8"/><circle cx="720" cy="110" r="8"/>
+    <circle cx="730" cy="380" r="8"/><circle cx="170" cy="520" r="8"/><circle cx="520" cy="550" r="8"/>
+    <circle cx="610" cy="500" r="8"/><circle cx="80" cy="240" r="8"/>
+  </g>
+  <circle cx="720" cy="110" r="14" fill="none" stroke="#c8342f" stroke-width="3"/>
+  <circle cx="720" cy="110" r="6" fill="#c8342f"/>
+
+  <!-- Chip central -->
+  <rect x="270" y="240" width="260" height="120" rx="18" fill="#14513a" stroke="#8bcfab" stroke-width="3"/>
+  <rect x="300" y="262" width="200" height="76" rx="10" fill="#0f3a2b"/>
+  <g stroke="#8bcfab" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M330 300 L370 300 L385 280 L415 320 L430 300 L470 300"/>
+  </g>
+</svg>
