@@ -1,0 +1,72 @@
+.about-cta-section {
+  padding: 2rem 0 5.5rem 0;
+  background: #ffffff;
+}
+
+.about-cta-panel {
+  background: linear-gradient(135deg, #c8102e 0%, #8f0a20 100%);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 4rem 2.25rem;
+  text-align: center;
+  box-shadow: 0 22px 42px rgba(200, 16, 46, 0.24);
+}
+
+.about-cta-panel h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+  font-weight: 800;
+  margin: 0 auto 1rem auto;
+  max-width: 780px;
+  line-height: 1.2;
+}
+
+.about-cta-panel p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 680px;
+  margin: 0 auto 2.25rem auto;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.about-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.about-btn-primary,
+.about-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 700;
+  font-size: 0.96rem;
+  padding: 0.95rem 1.75rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.about-btn-primary {
+  background: #ffffff;
+  color: #111827;
+}
+
+.about-btn-primary:hover {
+  background: #111827;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.about-btn-secondary {
+  background: rgba(17, 24, 39, 0.35);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.about-btn-secondary:hover {
+  background: #111827;
+  border-color: #111827;
+  transform: translateY(-2px);
+}

@@ -47,7 +47,7 @@ export const projects = [
     title: "Producción avícola",
     text: "Una línea productiva pensada para operar con orden y aportar a la sostenibilidad económica del grupo.",
     image: "images/projects/avicola.svg",
-    href: "/proyectos/produccion-avicola",
+    href: "/proyectos/?instituto-tecnologia-innovacion",
   },
   {
     icon: Wheat,

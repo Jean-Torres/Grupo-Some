@@ -1,0 +1,511 @@
+.estructura-page {
+  background-color: #ffffff;
+  color: #111827;
+  min-height: 100vh;
+}
+
+.est-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.est-section {
+  padding: 5rem 0;
+}
+
+.est-section-header {
+  max-width: 760px;
+  margin: 0 auto 3.25rem auto;
+  text-align: center;
+}
+
+.est-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #c8102e;
+  margin-bottom: 0.65rem;
+}
+
+.est-section-header h2 {
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+}
+
+.est-lead {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #4b5563;
+  margin: 0;
+}
+
+/* 1. HERO BANNER */
+.est-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #2b090e 100%);
+  color: #ffffff;
+  padding: 5.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.est-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.est-territory-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: rgba(200, 16, 46, 0.22);
+  border: 1px solid rgba(200, 16, 46, 0.5);
+  color: #fca5a5;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+}
+
+.est-hero-title {
+  font-size: clamp(2.2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 1.25rem 0;
+  color: #ffffff;
+}
+
+.est-hero-subtitle {
+  font-size: 1.12rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin: 0;
+  max-width: 600px;
+}
+
+/* Visual Interconectado en Hero */
+.est-hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.network-hub {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hub-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.22);
+}
+
+.ring-outer {
+  width: 300px;
+  height: 300px;
+}
+
+.ring-inner {
+  width: 205px;
+  height: 205px;
+  border-color: rgba(200, 16, 46, 0.45);
+}
+
+.hub-center-node {
+  position: relative;
+  z-index: 2;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: #c8102e;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow:
+    0 0 0 10px rgba(200, 16, 46, 0.2),
+    0 15px 30px rgba(0, 0, 0, 0.4);
+  padding: 0.5rem;
+}
+
+.hub-center-node span {
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+}
+
+.hub-center-node small {
+  font-size: 0.7rem;
+  opacity: 0.9;
+}
+
+.hub-satellite {
+  position: absolute;
+  z-index: 2;
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #f8fafc;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+.hub-satellite svg {
+  color: #f87171;
+}
+
+.sat-top {
+  top: 6px;
+}
+.sat-bottom-left {
+  bottom: 26px;
+  left: -6px;
+}
+.sat-bottom-right {
+  bottom: 26px;
+  right: -10px;
+}
+
+/* 2. NIVELES DE ESTRUCTURA */
+.est-levels-section {
+  background-color: #f8fafc;
+}
+
+.est-levels-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.est-level-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #c8102e;
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.est-level-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+}
+
+.level-number {
+  display: inline-block;
+  background: #fef2f2;
+  color: #c8102e;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+.level-card-top h3 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 0.25rem 0;
+}
+
+.level-sub {
+  display: block;
+  font-size: 0.88rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.level-desc {
+  margin: 1.15rem 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #374151;
+}
+
+.level-resp {
+  border-top: 1px solid #f1f5f9;
+  padding-top: 1.1rem;
+}
+
+.level-resp h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #111827;
+  margin: 0 0 0.75rem 0;
+}
+
+.level-resp ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.level-resp li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  color: #334155;
+}
+
+.resp-icon {
+  color: #c8102e;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* 3. SECCIÓN DIAGRAMA */
+.est-diagram-section {
+  background: #ffffff;
+}
+
+/* 4. MODELO DE COOPERACIÓN */
+.est-cooperation-section {
+  background: #111827;
+  color: #ffffff;
+}
+
+.est-header-light h2 {
+  color: #ffffff;
+}
+
+.est-header-light .est-lead {
+  color: #cbd5e1;
+}
+
+.est-coop-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.coop-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 2rem 1.65rem;
+  position: relative;
+  height: 100%;
+}
+
+.coop-step {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.08);
+}
+
+.coop-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(200, 16, 46, 0.2);
+  color: #f87171;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.coop-card h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem 0;
+  color: #ffffff;
+}
+
+.coop-card p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.coop-connector {
+  color: #c8102e;
+  display: flex;
+  justify-content: center;
+}
+
+/* 5. PRINCIPIOS ORGANIZACIONALES */
+.est-principles-section {
+  background: #f8fafc;
+}
+
+.est-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.principle-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1.85rem;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.principle-card:hover {
+  border-color: #c8102e;
+  transform: translateY(-3px);
+}
+
+.principle-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #c8102e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.15rem;
+}
+
+.principle-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 0.6rem 0;
+}
+
+.principle-card p {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0;
+}
+
+/* 6. SECCIÓN FINAL (CTA) */
+.est-cta-section {
+  padding: 4.5rem 0 5.5rem 0;
+  background: #ffffff;
+}
+
+.est-cta-box {
+  background: linear-gradient(135deg, #c8102e 0%, #8f0a20 100%);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 3.75rem 2.5rem;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(200, 16, 46, 0.22);
+}
+
+.est-cta-box h2 {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 800;
+  margin: 0 auto 1rem auto;
+  max-width: 720px;
+}
+
+.est-cta-box p {
+  font-size: 1.06rem;
+  line-height: 1.7;
+  max-width: 680px;
+  margin: 0 auto 2rem auto;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.est-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #ffffff;
+  color: #111827;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 0.95rem 1.85rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.est-cta-btn:hover {
+  background: #111827;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .est-hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .est-hero-subtitle {
+    margin: 0 auto;
+  }
+
+  .est-levels-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .est-coop-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .coop-connector {
+    transform: rotate(90deg);
+  }
+
+  .est-principles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .est-section {
+    padding: 3.5rem 0;
+  }
+
+  .est-principles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .network-hub {
+    width: 280px;
+    height: 280px;
+  }
+
+  .ring-outer {
+    width: 260px;
+    height: 260px;
+  }
+}

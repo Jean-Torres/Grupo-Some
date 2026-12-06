@@ -1,0 +1,124 @@
+.territorial-section {
+  background: #ffffff;
+}
+
+.territorial-intro {
+  max-width: 800px;
+  margin: 0 auto 3rem auto;
+  text-align: center;
+}
+
+.territorial-location-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: #fef2f2;
+  color: #c8102e;
+  border: 1px solid #fecaca;
+  padding: 0.38rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.territorial-intro .about-eyebrow {
+  display: block;
+}
+
+.territorial-intro h2 {
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 1.25rem 0;
+  line-height: 1.2;
+}
+
+.territorial-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.territorial-paragraphs p {
+  font-size: 1.04rem;
+  line-height: 1.72;
+  color: #4b5563;
+  margin: 0;
+}
+
+.territorial-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.territorial-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.territorial-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+}
+
+.territorial-img-wrap {
+  height: 190px;
+  overflow: hidden;
+}
+
+.territorial-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.territorial-card:hover .territorial-img-wrap img {
+  transform: scale(1.04);
+}
+
+.territorial-card-body {
+  padding: 1.45rem;
+  flex: 1;
+}
+
+.territorial-card-body h3 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 0.5rem 0;
+}
+
+.territorial-card-body p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0;
+}
+
+.territorial-note {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #c8102e;
+  border-radius: 8px;
+  padding: 0.95rem 1.15rem;
+  font-size: 0.88rem;
+  color: #475569;
+}
+
+.territorial-note svg {
+  color: #c8102e;
+  flex-shrink: 0;
+}

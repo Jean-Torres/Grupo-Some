@@ -1,0 +1,57 @@
+.home-pillars-section {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.home-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.home-pillar-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid var(--some-red);
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-pillar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+}
+
+.home-pillar-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #fef2f2;
+  color: var(--some-red);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+.home-pillar-card h3 {
+  font-size: 1.22rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 0.55rem 0;
+}
+
+.home-pillar-card p {
+  font-size: 0.96rem;
+  line-height: 1.62;
+  color: #4b5563;
+  margin: 0;
+}
+
+@media (max-width: 880px) {
+  .home-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}

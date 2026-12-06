@@ -1,0 +1,130 @@
+.triad-section {
+  background: linear-gradient(180deg, #111827 0%, #0f172a 100%);
+  color: #ffffff;
+}
+
+.triad-header {
+  max-width: 800px;
+  margin: 0 auto 3.5rem auto;
+  text-align: center;
+}
+
+.triad-eyebrow {
+  color: #fca5a5;
+}
+
+.triad-header h2 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.18;
+  margin: 0 0 1.4rem 0;
+}
+
+.triad-prose {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.triad-prose p {
+  font-size: 1.06rem;
+  line-height: 1.75;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.triad-connection-wrapper {
+  position: relative;
+}
+
+.triad-connector-line {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(200, 16, 46, 0.2),
+    rgba(200, 16, 46, 0.9),
+    rgba(200, 16, 46, 0.2)
+  );
+  z-index: 0;
+}
+
+.triad-cards-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.triad-card {
+  background: #1e293b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 4px solid #c8102e;
+  border-radius: 16px;
+  padding: 2.15rem 1.85rem;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.triad-card:hover {
+  transform: translateY(-5px);
+  border-color: #f87171;
+}
+
+.triad-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.35rem;
+}
+
+.triad-icon-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #c8102e;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(200, 16, 46, 0.35);
+}
+
+.triad-sub {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fca5a5;
+}
+
+.triad-card h3 {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  margin: 0 0 0.75rem 0;
+}
+
+.triad-card p {
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .triad-connector-line {
+    display: none;
+  }
+
+  .triad-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}

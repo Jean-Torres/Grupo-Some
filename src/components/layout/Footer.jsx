@@ -1,8 +1,8 @@
-import { Link } from '../../router/Router';
-import { contact, navItems, siteInfo, socials } from '../../data/site';
-import { ArrowUpRight, Mail, MapPin, Phone } from '../icons';
-import Logo from '../ui/Logo';
-import './Footer.css';
+import { Link } from "../../router/Router";
+import { contact, navItems, siteInfo, socials } from "../../data/site";
+import { ArrowUpRight, Mail, MapPin, Phone } from "../icons";
+import Logo from "../ui/Logo";
+import "./Footer.css";
 
 const contactIcons = { email: Mail, phone: Phone, location: MapPin };
 
@@ -37,7 +37,12 @@ function SocialItem({ label, url }) {
   }
   return (
     <li>
-      <a className="footer__social" href={url} target="_blank" rel="noopener noreferrer">
+      <a
+        className="footer__social"
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         {label}
         <ArrowUpRight size={15} aria-hidden="true" />
       </a>
@@ -87,7 +92,7 @@ export default function Footer() {
       <div className="footer__bar">
         <div className="container footer__bar-inner">
           <p>
-            © {new Date().getFullYear()} {siteInfo.name}. Todos los derechos reservados.
+            © {new Date().getFullYear()} {siteInfo.name}. Jeanky
           </p>
           <p className="footer__motto">{siteInfo.tagline}</p>
         </div>

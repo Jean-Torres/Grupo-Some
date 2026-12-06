@@ -1,0 +1,173 @@
+.fin-cycle-section {
+  background: #111827;
+  color: #ffffff;
+}
+
+.fin-header-light h2 {
+  color: #ffffff;
+}
+
+.fin-header-light .fin-lead {
+  color: #cbd5e1;
+}
+
+.econ-cycle-workspace {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.econ-stages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.econ-stage-btn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 1rem 1.25rem;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  color: #e2e8f0;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.econ-stage-btn:hover {
+  border-color: #94a3b8;
+  background: #263348;
+}
+
+.econ-stage-btn.is-active {
+  background: #c8102e;
+  border-color: #c8102e;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(200, 16, 46, 0.28);
+}
+
+.stage-badge {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  flex-shrink: 0;
+}
+
+.stage-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* Panel derecho */
+.econ-stage-detail {
+  position: sticky;
+  top: 5.5rem;
+  background: #ffffff;
+  color: #111827;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
+}
+
+.stage-detail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.detail-step-pill {
+  background: #fef2f2;
+  color: #c8102e;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+.detail-spin-icon {
+  color: #c8102e;
+}
+
+.econ-stage-detail h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin: 0 0 0.85rem 0;
+  line-height: 1.28;
+}
+
+.stage-detail-summary {
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: #374151;
+  margin: 0 0 1.35rem 0;
+}
+
+.stage-condition-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #111827;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.stage-condition-box svg {
+  color: #111827;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.stage-condition-box strong {
+  display: block;
+  font-size: 0.85rem;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+.stage-condition-box p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #4b5563;
+}
+
+.stage-feedback-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  background: #fef2f2;
+  border-radius: 8px;
+  padding: 0.95rem 1rem;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #7f1d1d;
+}
+
+.stage-feedback-note svg {
+  color: #c8102e;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+@media (max-width: 960px) {
+  .econ-cycle-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .econ-stage-detail {
+    position: static;
+  }
+}

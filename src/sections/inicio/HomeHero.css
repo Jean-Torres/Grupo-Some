@@ -1,0 +1,123 @@
+.home-hero {
+  position: relative;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  background-color: #0f172a;
+  overflow: hidden;
+}
+
+.home-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.home-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    rgba(15, 23, 42, 0.94) 0%,
+    rgba(17, 24, 39, 0.84) 55%,
+    rgba(153, 11, 34, 0.52) 100%
+  );
+}
+
+.home-hero-accent-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--some-red);
+}
+
+.home-hero-inner {
+  position: relative;
+  z-index: 1;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.home-hero-eyebrow {
+  display: inline-block;
+  background: rgba(200, 16, 46, 0.24);
+  border: 1px solid rgba(252, 165, 165, 0.35);
+  color: #fecaca;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1.35rem;
+}
+
+.home-hero-title {
+  font-size: clamp(2.35rem, 4.6vw, 3.7rem);
+  font-weight: 800;
+  line-height: 1.12;
+  max-width: 780px;
+  margin: 0 0 1.3rem 0;
+  color: #ffffff;
+  letter-spacing: -0.015em;
+}
+
+.home-hero-subtitle {
+  font-size: clamp(1.06rem, 1.5vw, 1.2rem);
+  line-height: 1.72;
+  color: #e2e8f0;
+  max-width: 650px;
+  margin: 0 0 2.25rem 0;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.home-btn-primary,
+.home-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.95rem 1.7rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.96rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.home-btn-primary {
+  background: var(--some-red);
+  color: #ffffff;
+  box-shadow: 0 12px 26px rgba(200, 16, 46, 0.35);
+}
+
+.home-btn-primary:hover {
+  background: var(--some-red-dark);
+  transform: translateY(-2px);
+}
+
+.home-btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.home-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}

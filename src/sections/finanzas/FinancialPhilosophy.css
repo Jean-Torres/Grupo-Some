@@ -1,0 +1,62 @@
+.fin-philosophy-section {
+  background: #ffffff;
+}
+
+.fin-sublead {
+  font-size: 1rem;
+  line-height: 1.72;
+  color: #4b5563;
+  margin: 1rem 0 0 0;
+}
+
+.fin-objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.fin-objective-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #c8102e;
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fin-objective-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.07);
+}
+
+.objective-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #fef2f2;
+  color: #c8102e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.fin-objective-card h3 {
+  font-size: 1.22rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 0.65rem 0;
+}
+
+.fin-objective-card p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #4b5563;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .fin-objectives-grid {
+    grid-template-columns: 1fr;
+  }
+}

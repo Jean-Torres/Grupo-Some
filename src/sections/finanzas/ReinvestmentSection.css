@@ -1,0 +1,202 @@
+.fin-reinv-section {
+  background: #ffffff;
+}
+
+.reinv-top-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.5rem;
+  align-items: start;
+  margin-bottom: 2.75rem;
+}
+
+.reinv-intro h2 {
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 1.1rem 0;
+  line-height: 1.2;
+}
+
+.reinv-intro > p {
+  font-size: 1.04rem;
+  line-height: 1.72;
+  color: #374151;
+  margin: 0 0 1.65rem 0;
+}
+
+.reinv-benchmark-card {
+  background: #111827;
+  color: #ffffff;
+  border-left: 5px solid #c8102e;
+  border-radius: 12px;
+  padding: 1.4rem 1.6rem;
+}
+
+.benchmark-value span {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fca5a5;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.benchmark-value strong {
+  display: block;
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.45rem;
+}
+
+.reinv-benchmark-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+}
+
+.reinv-destinations-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.85rem;
+}
+
+.reinv-destinations-box h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 1.2rem 0;
+}
+
+.reinv-dest-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.reinv-dest-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.dest-check {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: #fef2f2;
+  color: #c8102e;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Ciclo visual */
+.reinv-cycle-panel {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.reinv-cycle-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #c8102e;
+  margin-bottom: 1.25rem;
+}
+
+.reinv-cycle-steps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.cycle-step-pill {
+  flex: 1 1 150px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.step-num {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #c8102e;
+}
+
+.step-text {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+}
+
+.cycle-arrow {
+  color: #94a3b8;
+  display: inline-flex;
+}
+
+/* Liquidity callout */
+.reinv-liquidity-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #d97706;
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+}
+
+.reinv-liquidity-callout svg {
+  color: #d97706;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.reinv-liquidity-callout h4 {
+  margin: 0 0 0.35rem 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #92400e;
+}
+
+.reinv-liquidity-callout p {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.6;
+  color: #78350f;
+}
+
+@media (max-width: 900px) {
+  .reinv-top-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cycle-arrow {
+    display: none;
+  }
+}

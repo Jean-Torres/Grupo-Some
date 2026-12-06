@@ -1,0 +1,49 @@
+.fin-cta-section {
+  padding: 5rem 0 5.5rem 0;
+  background: #ffffff;
+}
+
+.fin-cta-box {
+  background: linear-gradient(135deg, #c8102e 0%, #8f0a20 100%);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 3.75rem 2.25rem;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(200, 16, 46, 0.22);
+}
+
+.fin-cta-box h2 {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 800;
+  margin: 0 auto 1rem auto;
+  max-width: 740px;
+  line-height: 1.2;
+}
+
+.fin-cta-box p {
+  font-size: 1.06rem;
+  line-height: 1.7;
+  max-width: 680px;
+  margin: 0 auto 2rem auto;
+  color: rgba(255, 255, 255, 0.93);
+}
+
+.fin-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #ffffff;
+  color: #111827;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 0.95rem 1.85rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.fin-cta-btn:hover {
+  background: #111827;
+  color: #ffffff;
+  transform: translateY(-2px);
+}

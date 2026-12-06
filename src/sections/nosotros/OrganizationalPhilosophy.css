@@ -1,0 +1,114 @@
+.org-system-section {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.org-system-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.org-system-intro h2 {
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+  margin: 0 0 1.15rem 0;
+}
+
+.org-system-intro p {
+  font-size: 1.04rem;
+  line-height: 1.72;
+  color: #4b5563;
+  margin: 0 0 2rem 0;
+}
+
+.org-structure-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: #111827;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.96rem;
+  padding: 0.95rem 1.7rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.org-structure-btn:hover {
+  background: #c8102e;
+  transform: translateY(-2px);
+}
+
+.org-diagram-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.org-diagram-node {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #c8102e;
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.04);
+}
+
+.org-node-step {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: #111827;
+  padding: 0.28rem 0.55rem;
+  border-radius: 6px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.org-node-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+
+.org-node-title-row strong {
+  font-size: 1rem;
+  color: #111827;
+}
+
+.org-node-title-row span {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #c8102e;
+}
+
+.org-node-content p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.52;
+  color: #4b5563;
+}
+
+.org-node-connector {
+  display: flex;
+  justify-content: center;
+  padding: 0.28rem 0;
+  color: #94a3b8;
+}
+
+@media (max-width: 960px) {
+  .org-system-grid {
+    grid-template-columns: 1fr;
+  }
+}

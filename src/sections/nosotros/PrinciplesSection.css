@@ -1,0 +1,51 @@
+.principles-section {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.principles-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+  gap: 1.5rem;
+}
+
+.principle-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1.75rem;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.principle-card:hover {
+  transform: translateY(-4px);
+  border-color: #c8102e;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.06);
+}
+
+.principle-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 11px;
+  background: #fef2f2;
+  color: #c8102e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.15rem;
+}
+
+.principle-card h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 0.6rem 0;
+}
+
+.principle-card p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #4b5563;
+  margin: 0;
+}

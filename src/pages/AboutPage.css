@@ -1,0 +1,45 @@
+.about-page {
+  background-color: #ffffff;
+  color: #111827;
+  min-height: 100vh;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.about-section {
+  padding: 5.25rem 0;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #c8102e;
+  margin-bottom: 0.65rem;
+}
+
+.about-header-centered {
+  max-width: 780px;
+  margin: 0 auto 3.25rem auto;
+  text-align: center;
+}
+
+.about-header-centered h2 {
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+  line-height: 1.2;
+}
+
+@media (max-width: 640px) {
+  .about-section {
+    padding: 3.85rem 0;
+  }
+}

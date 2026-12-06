@@ -1,0 +1,440 @@
+.org-interactive-container {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+}
+
+/* Barra superior */
+.org-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.org-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot-n1 {
+  background-color: #c8102e;
+}
+.dot-n2 {
+  background-color: #111827;
+}
+.dot-n3 {
+  background-color: #475569;
+}
+.dot-n4 {
+  background-color: #94a3b8;
+}
+
+.org-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.org-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1f2937;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.org-ctrl-btn:hover {
+  background: #111827;
+  color: #ffffff;
+  border-color: #111827;
+}
+
+/* Disclaimer */
+.org-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  background: #fef2f2;
+  border-left: 4px solid #c8102e;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+.org-disclaimer svg {
+  color: #c8102e;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Workspace: Árbol + Panel */
+.org-workspace {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 1.75rem;
+  margin-top: 1.75rem;
+  align-items: start;
+}
+
+.org-tree-canvas {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  overflow-x: auto;
+}
+
+/* Jerarquía visual del árbol */
+.org-branch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.org-children-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+}
+
+.org-children-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 1.25rem;
+  background-color: #cbd5e1;
+  transform: translateX(-50%);
+}
+
+/* Grid horizontal para el Nivel 3 (Empresas) en pantallas amplias */
+.children-level-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(175px, 1fr));
+  gap: 1rem;
+  align-items: start;
+  border-top: 2px solid #cbd5e1;
+}
+
+.children-level-3 > .org-branch {
+  position: relative;
+}
+
+/* Tarjetas de Nodos */
+.org-node-card {
+  width: 100%;
+  max-width: 340px;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+  text-align: left;
+}
+
+.org-node-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.org-node-card.is-selected {
+  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.22);
+}
+
+/* Diferenciación visual por Nivel */
+.nivel-card-1 {
+  background: linear-gradient(135deg, #c8102e 0%, #990b22 100%);
+  color: #ffffff;
+  border-color: #c8102e;
+}
+
+.nivel-card-1 .org-node-badge {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.nivel-card-1 .org-node-icon {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.nivel-card-2 {
+  background: #111827;
+  color: #ffffff;
+  border-color: #111827;
+}
+
+.nivel-card-2 .org-node-badge {
+  background: rgba(200, 16, 46, 0.25);
+  color: #fca5a5;
+}
+
+.nivel-card-2 .org-node-icon {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.nivel-card-3 {
+  background: #ffffff;
+  color: #111827;
+  border-color: #cbd5e1;
+}
+
+.nivel-card-3.is-selected {
+  border-color: #c8102e;
+}
+
+.nivel-card-3 .org-node-badge {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.nivel-card-3 .org-node-icon {
+  background: #fef2f2;
+  color: #c8102e;
+}
+
+.nivel-card-4 {
+  background: #f8fafc;
+  color: #334155;
+  border-style: dashed;
+  border-color: #94a3b8;
+  padding: 0.8rem 0.95rem;
+}
+
+.nivel-card-4 .org-node-badge {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.org-node-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.55rem;
+}
+
+.org-node-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.org-node-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  line-height: 1.2;
+}
+
+.org-node-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.org-expand-btn {
+  margin-top: 0.75rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(255, 255, 255, 0.12);
+  color: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.nivel-card-3 .org-expand-btn {
+  background: #f8fafc;
+  color: #334155;
+}
+
+.org-expand-btn:hover {
+  background: rgba(200, 16, 46, 0.15);
+}
+
+/* Panel Contextual Derecho */
+.org-detail-panel {
+  position: sticky;
+  top: 6rem;
+  background: #111827;
+  color: #f8fafc;
+  border-radius: 14px;
+  padding: 1.75rem;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(17, 24, 39, 0.16);
+}
+
+.detail-panel-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: #c8102e;
+}
+
+.detail-panel-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin-bottom: 1.15rem;
+}
+
+.detail-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(200, 16, 46, 0.2);
+  color: #f87171;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.detail-level-tag {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fca5a5;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.detail-title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.detail-summary {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+  margin-bottom: 1.35rem;
+}
+
+.detail-functions h4 {
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  margin: 0 0 0.75rem 0;
+}
+
+.detail-functions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.detail-functions li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  line-height: 1.45;
+}
+
+.detail-check {
+  color: #ef4444;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.detail-example-note {
+  margin-top: 1.35rem;
+  padding: 0.75rem 0.9rem;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 8px;
+  font-size: 0.82rem;
+  color: #94a3b8;
+  border-left: 3px solid #f59e0b;
+}
+
+/* Adaptación Responsive */
+@media (max-width: 1100px) {
+  .org-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .org-detail-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .org-interactive-container {
+    padding: 1.15rem;
+  }
+
+  .children-level-3 {
+    grid-template-columns: 1fr;
+    border-top: none;
+    padding-left: 1rem;
+    border-left: 2px solid #cbd5e1;
+  }
+
+  .org-node-card {
+    max-width: 100%;
+  }
+}

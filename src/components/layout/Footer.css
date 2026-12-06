@@ -62,7 +62,7 @@
 
 .footer__placeholder {
   font-style: italic;
-  color: rgb(255 255 255 / 45%);
+  color: rgba(255, 255, 255, 0.45);
 }
 
 .footer__social {
@@ -82,7 +82,7 @@ a.footer__social:hover {
 }
 
 .footer__social.is-pending::after {
-  content: 'Por completar';
+  content: "Por completar";
   margin-left: 0.5rem;
   font-size: 0.78rem;
   font-style: italic;

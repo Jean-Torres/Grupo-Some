@@ -1,0 +1,52 @@
+.finance-page {
+  background-color: #ffffff;
+  color: #111827;
+  min-height: 100vh;
+}
+
+.fin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.fin-section {
+  padding: 5rem 0;
+}
+
+.fin-header-centered {
+  max-width: 780px;
+  margin: 0 auto 3rem auto;
+  text-align: center;
+}
+
+.fin-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #c8102e;
+  margin-bottom: 0.65rem;
+}
+
+.fin-header-centered h2 {
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+}
+
+.fin-lead {
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: #4b5563;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .fin-section {
+    padding: 3.75rem 0;
+  }
+}

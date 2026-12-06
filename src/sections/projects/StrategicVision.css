@@ -1,0 +1,136 @@
+.proj-strategic-section {
+  padding: 5.5rem 0;
+  background: #111827;
+  color: #ffffff;
+}
+
+.strategic-header {
+  max-width: 780px;
+  margin: 0 auto 2.75rem auto;
+  text-align: center;
+}
+
+.strategic-header h2 {
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 1.1rem 0;
+  line-height: 1.2;
+}
+
+.strategic-header p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.strategic-hub-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  background: rgba(200, 16, 46, 0.18);
+  border: 1px solid rgba(200, 16, 46, 0.45);
+  color: #fecaca;
+  padding: 0.85rem 1.25rem;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 2.25rem;
+  text-align: center;
+}
+
+.strategic-sectors-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+}
+
+.strategic-sector-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-top: 4px solid #c8102e;
+  border-radius: 14px;
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.strategic-sector-card:hover {
+  transform: translateY(-4px);
+  border-color: #ef4444;
+}
+
+.sector-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1.15rem;
+}
+
+.sector-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(200, 16, 46, 0.22);
+  color: #f87171;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sector-level-pill {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+}
+
+.strategic-sector-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.75rem 0;
+  line-height: 1.3;
+}
+
+.sector-desc {
+  font-size: 0.91rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+  margin: 0 0 1.25rem 0;
+  flex: 1;
+}
+
+.sector-role-box {
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: #94a3b8;
+}
+
+.sector-role-box strong {
+  color: #fca5a5;
+}
+
+@media (max-width: 1080px) {
+  .strategic-sectors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .strategic-sectors-grid {
+    grid-template-columns: 1fr;
+  }
+}
