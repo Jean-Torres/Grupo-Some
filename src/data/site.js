@@ -86,7 +86,15 @@ export const contact = [
 ];
 
 export const socials = [
-  { id: "facebook", label: "Facebook", url: "" },
-  { id: "instagram", label: "Instagram", url: "" },
-  { id: "linkedin", label: "LinkedIn", url: "" },
+  {
+    id: "facebook",
+    label: "Facebook",
+    url: "https://www.facebook.com/profile.php?id=61595405213480",
+  },
+  {
+    id: "tiktok",
+    label: "Tiktok",
+    url: "https://www.tiktok.com/@some40749?_r=1&_t=ZS-9C2ruKO3IYf",
+  },
+  // { id: "linkedin", label: "LinkedIn", url: "" },
 ];
